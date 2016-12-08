@@ -12,6 +12,6 @@ TDD is very useful in agile development - due to ability quickly react to change
 TODO: read "Managing the development of large software system" by Dr. Winston Royce ("...personal view...") ("..risky and invites failure ...") Waterfall environment description
 Rapid Deveopment: "Taming Wild Software Schedules" Steve McComell
 
-** Is a TDD "forcable" by manager or is it freedom of choice of programmer ? **
+**Is a TDD "forcable" by manager or is it freedom of choice of programmer ?**
 You can force people by following steps of TDD, (you should use word "encourage"), but it will not learn people to design better.. This is more question about people and psychology than a technology. Don't push people into it by once, involve them in process to understand better the benefits of TDD. More on afternoon of day 3 .
 
