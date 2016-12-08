@@ -1,10 +1,10 @@
 http://bit.ly/2gn3KLq
 
-**When to add guard clauses ( ifs with return - null checks etc.) **
+**When to add guard clauses ( ifs with return - null checks etc.)**
 
 guard clauses are not bad - it is good alernative to nested ifs. Keep in mind, that you should not get overflown by guard clauses (check rules generally)
 
-**What is the relationship between TDD and software development process in general **
+**What is the relationship between TDD and software development process in general**
 
 [TDD](http://wiki.c2.com/?TestDrivenDevelopment) is usable in almost any dev environment - even in waterfall in phases from program design to testing. But the ability to have continous delivery or behavioral programming is highly reduced due to waterfall principles.
 
